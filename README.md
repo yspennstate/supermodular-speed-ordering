@@ -1,5 +1,7 @@
 # Supermodular ordering of speeded-up Markov chains without stochastic monotonicity
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24069938](https://doi.org/10.5281/zenodo.24069938) (all versions).
 
 Yitzchak Shmalo
